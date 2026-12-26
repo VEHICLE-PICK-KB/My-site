@@ -1,7 +1,7 @@
 // English editorial draft. Project facts are based on the owner's project history.
 // Keep claims and screenshots in sync with the work; update individual entries as it develops.
 const projectRepos = {
-  gt: 'https://github.com/VEHICLE-PICK-KB/gt5-research',
+  gt: 'https://github.com/VEHICLE-PICK-KB/GT5-modifications-research/tree/master',
   ml: 'https://github.com/VEHICLE-PICK-KB/Speeduino-ML-AI',
   automation: 'https://github.com/VEHICLE-PICK-KB/FCC-Automation-CCC'
 };
